@@ -75,7 +75,7 @@
     "remark-gfm": "4.0.1",
     "remark-math": "6.0.0",
     "remark-mdx-frontmatter": "6.0.0",
-    "satori": "0.63.2",
+    "satori": "0.64.2",
     "sharp": "0.35.6",
     "shiki": "4.6.0",
     "tailwindcss": "^4.0.0",
