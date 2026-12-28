@@ -40,7 +40,7 @@
     "@types/gtag.js": "0.0.20",
     "@types/mdx": "2.0.14",
     "@types/node": "26.6.12",
-    "@types/react": "19.3.3",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
     "budoux": "0.10.4",
     "eslint": "10.16.0",
