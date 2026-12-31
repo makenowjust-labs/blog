@@ -23,9 +23,9 @@
         "@eslint/compat": "2.1.1",
         "@eslint/eslintrc": "3.3.7",
         "@eslint/js": "10.0.1",
-        "@fontsource/biz-udpgothic": "5.3.0",
-        "@fontsource/share-tech-mono": "5.3.0",
-        "@fontsource/sometype-mono": "5.3.0",
+        "@fontsource/biz-udpgothic": "5.3.1",
+        "@fontsource/share-tech-mono": "5.3.1",
+        "@fontsource/sometype-mono": "5.3.1",
         "@mdx-js/loader": "3.1.1",
         "@mdx-js/react": "3.1.1",
         "@mermaid-js/mermaid-cli": "12.2.0",
@@ -158,13 +158,13 @@
 
     "@fontsource-variable/recursive": ["@fontsource-variable/recursive@5.3.0", "", {}, "sha512-4B4/lWCVeZgdbpJdIIU1sOVO/ECjjM673ohuxvyQ6uCK41TPlGzKRNokKY84noUgGYnpwc//MW4k2KrOMY19jQ=="],
 
-    "@fontsource/biz-udpgothic": ["@fontsource/biz-udpgothic@5.3.0", "", {}, "sha512-uBcdaC2/Bg7GEhzWSb2REs8azL1ys+KpI8TmPnJa2xtaD8DVMgsRbtIcEss8xjN5KRtp8E0+LFbG43FhkWZdPw=="],
+    "@fontsource/biz-udpgothic": ["@fontsource/biz-udpgothic@5.3.1", "", {}, "sha512-Qfsd4rL0pluMdbNMf/hgdosMi+QNnuwMQNuH323oi7n6v6uqJenD6dZ9F6rfd9B8ak/e2h3ocNqrE6nAu4iUcA=="],
 
     "@fontsource/open-sans": ["@fontsource/open-sans@5.3.0", "", {}, "sha512-V1bdMlGNyZrJwzrdusshMOw2YR0aqYDL7kOo9dkxUEKl8dFv66A9HLckOOXl572sG/7ohhDQrCrTFGSn9LZcSw=="],
 
-    "@fontsource/share-tech-mono": ["@fontsource/share-tech-mono@5.3.0", "", {}, "sha512-hVEzVCzEid/fBfhggMyvkfDzn9ODrMihxC0EiOeQK3BuQNvdjmith2ERnoDNUkbW8zhufbKNuCgaSoT8LUNpuQ=="],
+    "@fontsource/share-tech-mono": ["@fontsource/share-tech-mono@5.3.1", "", {}, "sha512-QmsitwQJrPROoa7K+31Fik5fCMSI8guDcOQ10UBUIP/Eh9c7C4byol/182c9UvVCKDmIQ/uoTGHJE5TzHa82kQ=="],
 
-    "@fontsource/sometype-mono": ["@fontsource/sometype-mono@5.3.0", "", {}, "sha512-Qqt/fCJh8W3VGLohf/fql6dtybk1RtMDXgzWyxI1RjeuqRr3vv/Y0Nl2M7C8NTwVN2SbeuoYg75HzP+3FQmJ0A=="],
+    "@fontsource/sometype-mono": ["@fontsource/sometype-mono@5.3.1", "", {}, "sha512-CKR57zXsX16T7jTHld8G0BrLw3LqeEWgntGoKoL4fQtJ7li7up69VS5bW5VbpG3HmkVmojVVMxR57TJxw2FAVw=="],
 
     "@fortawesome/fontawesome-free": ["@fortawesome/fontawesome-free@7.2.0", "", {}, "sha512-3DguDv/oUE+7vjMeTSOjCSG+KeawgVQOHrKRnvUuqYh1mfArrh7s+s8hXW3e4RerBA1+Wh+hBqf8sJNpqNrBWg=="],
 
